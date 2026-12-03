@@ -53,3 +53,7 @@ ResNet-50 with ImageNet weights (`IMAGENET1K_V2`), last residual block fine-tune
 ## Data
 
 The images are not redistributed here; the scripts fetch them from the museums' public APIs. The Met's collection metadata is released under CC0 (https://github.com/metmuseum/openaccess). The Cleveland Museum of Art's data is CC0 and `download_cleveland.py` keeps only images whose licence status is CC0 (https://openaccess-api.clevelandart.org). The CSV files here are modified, filtered versions of the museums' data, with derived columns (`year`, `span`, `artist_group`).
+
+## Licence
+
+The code (notebook, scripts) is released under the MIT licence, see `LICENSE`. The data files and figures derive from museum collections and keep the museums' terms: CC0 for The Met's metadata and for Cleveland's data and CC0 images.

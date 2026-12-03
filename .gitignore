@@ -1,0 +1,11 @@
+# large or redistributable-only-by-the-museums files
+data/MetObjects.csv
+images/
+images_cleveland/
+checkpoints/
+cache/
+smoke_*/
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

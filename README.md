@@ -47,7 +47,7 @@ ResNet-50 with ImageNet weights (`IMAGENET1K_V2`), last residual block fine-tune
 2. Choose a working folder `PROJECT_DIR` (default `~/mgsc673_project`, or set the `PROJECT_DIR` environment variable). Copy `data/`, `results/` and the four scripts into it.
 3. Download `MetObjects.csv` from https://github.com/metmuseum/openaccess into `PROJECT_DIR/data/`.
 4. From `PROJECT_DIR`, run `python download.py` (about 90 minutes) and `python download_cleveland.py` (about 15 minutes).
-5. Download the 6 weight files of the final recipe from the [v1.0 release](../../releases/tag/v1.0) into `PROJECT_DIR/checkpoints/`.
+5. Download the 6 weight files of the final recipe from the [v1.0 release](https://github.com/coredium98/style-or-varnish/releases/tag/v1.0) into `PROJECT_DIR/checkpoints/`.
 6. Run the notebook top to bottom. With `results/` and the checkpoints in place nothing is retrained (about 7 minutes on an Apple M3). Without them, every model is trained again (3 to 4 hours).
 
 ## Data
